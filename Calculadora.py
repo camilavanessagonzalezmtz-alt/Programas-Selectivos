@@ -1,0 +1,6 @@
+print("Calculadora de calificaciones finales") 
+parciales = float(input("ingresa la calificacion de parciales: "))
+proyecto = float(input("ingresa la calificacion de proyecto: "))
+examen = float(input("ingresa la calificacion del examen: "))
+calificacion_final = (parciales * 0.40) + (proyecto * 0.30) + (examen * 0.30)
+print("la calificacion final e: ", round(calificacion_final, 2))
